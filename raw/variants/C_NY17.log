@@ -1,0 +1,7 @@
+MODE=buffer MPART=0.00019377162629757782 N0=18207 h=0.01060 rate=21675/unit time
+  t=2.00000 cycle=4011 N=27850 dt=0.00003 rho=(0.78,6.63) inj=43245 rem=33602 [919s]
+  t=2.50000 cycle=4956 N=29463 dt=0.00018 rho=(0.79,6.72) inj=53996 rem=42740 [1260s]
+  t=2.69528 cycle=5323 N=29962 dt=0.00059 rho=(0.80,6.54) inj=58200 rem=46445 [1397s]
+  t=3.00000 cycle=5890 N=30661 dt=0.00042 rho=(0.78,6.87) inj=64810 rem=52356 [1609s]
+  t=4.00000 cycle=7782 N=32241 dt=0.00029 rho=(0.78,7.19) inj=86436 rem=72402 [2308s]
+saved /home/claude/variants/C_NY17.npz; 7782 cycles, 2309s

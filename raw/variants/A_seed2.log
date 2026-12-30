@@ -1,0 +1,9 @@
+MODE=recycle MPART=0.0004 N0=10647 h=0.01386 rate=10500/unit time
+  t=0.64389 cycle=939 N=10647 dt=0.00080 rho=(0.95,6.61) inj=0 rem=0 [58s]
+  t=0.86453 cycle=1249 N=10647 dt=0.00034 rho=(0.95,6.48) inj=0 rem=0 [79s]
+  t=1.35845 cycle=1933 N=10647 dt=0.00016 rho=(0.95,6.38) inj=0 rem=0 [125s]
+  t=2.00000 cycle=2715 N=10647 dt=0.00043 rho=(0.95,4.35) inj=0 rem=0 [175s]
+  t=2.03021 cycle=2750 N=10647 dt=0.00023 rho=(0.95,4.87) inj=0 rem=0 [178s]
+  t=2.50000 cycle=3288 N=10647 dt=0.00076 rho=(0.95,5.04) inj=0 rem=0 [218s]
+  t=2.69528 cycle=3516 N=10647 dt=0.00065 rho=(0.95,4.62) inj=0 rem=0 [235s]
+saved /home/claude/variants/A_seed2.npz; 3516 cycles, 235s

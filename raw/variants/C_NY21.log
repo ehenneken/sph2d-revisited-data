@@ -1,0 +1,5 @@
+MODE=buffer MPART=0.000126984126984127 N0=27783 h=0.00858 rate=33075/unit time
+  t=2.00000 cycle=5107 N=42454 dt=0.00003 rho=(0.79,7.30) inj=65981 rem=51310 [1761s]
+  t=2.50000 cycle=6333 N=45035 dt=0.00015 rho=(0.78,7.23) inj=82499 rem=65247 [2356s]
+  t=2.69528 cycle=6806 N=45829 dt=0.00017 rho=(0.78,8.01) inj=88958 rem=70912 [2600s]
+saved /home/claude/variants/C_NY21.npz; 6806 cycles, 2600s

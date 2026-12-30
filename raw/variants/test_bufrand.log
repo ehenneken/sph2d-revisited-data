@@ -1,0 +1,3 @@
+MODE=bufrand MPART=0.00033136 N0=10647 h=0.01386 rate=12675/unit time
+  t=0.30000 cycle=478 N=11433 dt=0.00044 rho=(0.79,6.39) inj=3802 rem=3016 [27s]
+saved /home/claude/variants/test_bufrand.npz; 478 cycles, 27s

@@ -1,0 +1,11 @@
+MODE=recycle MPART=0.0004 N0=10647 h=0.01386 rate=10500/unit time
+  t=0.64389 cycle=941 N=10647 dt=0.00027 rho=(0.95,6.32) inj=0 rem=0 [70s]
+  t=0.86453 cycle=1253 N=10647 dt=0.00065 rho=(0.95,6.53) inj=0 rem=0 [100s]
+  t=1.35845 cycle=1934 N=10647 dt=0.00000 rho=(0.95,6.11) inj=0 rem=0 [161s]
+  t=2.00000 cycle=2677 N=10647 dt=0.00011 rho=(0.95,4.92) inj=0 rem=0 [226s]
+  t=2.03021 cycle=2710 N=10647 dt=0.00067 rho=(0.95,4.99) inj=0 rem=0 [228s]
+  t=2.50000 cycle=3243 N=10647 dt=0.00068 rho=(0.95,5.00) inj=0 rem=0 [273s]
+  t=2.69528 cycle=3465 N=10647 dt=0.00004 rho=(0.95,4.45) inj=0 rem=0 [291s]
+  t=3.00000 cycle=3823 N=10647 dt=0.00061 rho=(0.95,4.17) inj=0 rem=0 [322s]
+  t=4.00000 cycle=5022 N=10647 dt=0.00048 rho=(0.95,4.15) inj=0 rem=0 [416s]
+saved /home/claude/variants/A_recycle_m4e-4.npz; 5022 cycles, 416s

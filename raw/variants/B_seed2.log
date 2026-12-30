@@ -1,0 +1,9 @@
+MODE=rate MPART=0.00033136 N0=10647 h=0.01386 rate=12675/unit time
+  t=0.64389 cycle=1568 N=12266 dt=0.00021 rho=(0.78,6.38) inj=8161 rem=6542 [140s]
+  t=0.86453 cycle=2101 N=13037 dt=0.00005 rho=(0.79,6.51) inj=10957 rem=8567 [203s]
+  t=1.35845 cycle=3198 N=15162 dt=0.00052 rho=(0.79,7.44) inj=17218 rem=12703 [362s]
+  t=2.00000 cycle=4452 N=17187 dt=0.00045 rho=(0.80,6.81) inj=25350 rem=18810 [603s]
+  t=2.03021 cycle=4512 N=17264 dt=0.00022 rho=(0.79,6.65) inj=25732 rem=19115 [616s]
+  t=2.50000 cycle=5430 N=18303 dt=0.00032 rho=(0.78,6.82) inj=31687 rem=24031 [832s]
+  t=2.69528 cycle=5814 N=18667 dt=0.00025 rho=(0.78,6.90) inj=34162 rem=26142 [931s]
+saved /home/claude/variants/B_seed2.npz; 5814 cycles, 932s

@@ -1,0 +1,9 @@
+MODE=lattice MPART=0.00033136 N0=10647 h=0.01386 rate=12675/unit time
+  t=0.64389 cycle=1551 N=12283 dt=0.00021 rho=(0.79,6.27) inj=8179 rem=6543 [99s]
+  t=0.86453 cycle=2076 N=12975 dt=0.00035 rho=(0.79,5.81) inj=10915 rem=8587 [152s]
+  t=1.35845 cycle=3216 N=15097 dt=0.00037 rho=(0.80,7.22) inj=17159 rem=12709 [291s]
+  t=2.00000 cycle=4629 N=17062 dt=0.00015 rho=(0.86,6.36) inj=25276 rem=18861 [496s]
+  t=2.03021 cycle=4694 N=17113 dt=0.00031 rho=(0.87,6.38) inj=25632 rem=19166 [506s]
+  t=2.50000 cycle=5699 N=18069 dt=0.00018 rho=(0.84,6.14) inj=31573 rem=24151 [677s]
+  t=2.69528 cycle=6113 N=18320 dt=0.00041 rho=(0.81,6.20) inj=34008 rem=26335 [746s]
+saved /home/claude/variants/L13_lattice.npz; 6113 cycles, 746s

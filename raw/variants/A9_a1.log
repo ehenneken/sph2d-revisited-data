@@ -1,0 +1,5 @@
+MODE=recycle MPART=0.0004 N0=5103 h=0.01779 rate=10500/unit time
+  t=2.00000 cycle=3862 N=5103 dt=0.00030 rho=(0.57,2.06) inj=0 rem=0 [95s]
+  t=2.50000 cycle=4639 N=5103 dt=0.00038 rho=(0.57,1.98) inj=0 rem=0 [113s]
+  t=2.70200 cycle=4952 N=5103 dt=0.00042 rho=(0.57,2.14) inj=0 rem=0 [120s]
+saved /home/claude/variants/A9_a1.npz; 4952 cycles, 120s

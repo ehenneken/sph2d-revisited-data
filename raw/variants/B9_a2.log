@@ -1,0 +1,5 @@
+MODE=rate MPART=0.000691358024691358 N0=5103 h=0.01779 rate=6075/unit time
+  t=2.00000 cycle=2904 N=8182 dt=0.00019 rho=(1.00,7.03) inj=12150 rem=9071 [115s]
+  t=2.50000 cycle=3488 N=8742 dt=0.00012 rho=(0.99,6.33) inj=15187 rem=11548 [153s]
+  t=2.63890 cycle=3649 N=8848 dt=0.00022 rho=(0.99,6.36) inj=16031 rem=12286 [164s]
+saved /home/claude/variants/B9_a2.npz; 3649 cycles, 164s

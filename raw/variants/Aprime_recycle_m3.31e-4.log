@@ -1,0 +1,11 @@
+MODE=recycle MPART=0.00033136 N0=10647 h=0.01386 rate=12675/unit time
+  t=0.64389 cycle=938 N=10647 dt=0.00058 rho=(0.78,5.33) inj=0 rem=0 [67s]
+  t=0.86453 cycle=1253 N=10647 dt=0.00035 rho=(0.78,5.27) inj=0 rem=0 [96s]
+  t=1.35845 cycle=1941 N=10647 dt=0.00072 rho=(0.78,5.05) inj=0 rem=0 [155s]
+  t=2.00000 cycle=2710 N=10647 dt=0.00047 rho=(0.78,3.96) inj=0 rem=0 [216s]
+  t=2.03021 cycle=2745 N=10647 dt=0.00054 rho=(0.78,4.09) inj=0 rem=0 [219s]
+  t=2.50000 cycle=3276 N=10647 dt=0.00010 rho=(0.78,4.27) inj=0 rem=0 [261s]
+  t=2.69528 cycle=3505 N=10647 dt=0.00083 rho=(0.78,4.13) inj=0 rem=0 [279s]
+  t=3.00000 cycle=3889 N=10647 dt=0.00001 rho=(0.78,4.10) inj=0 rem=0 [306s]
+  t=4.00000 cycle=5188 N=10647 dt=0.00039 rho=(0.78,3.68) inj=0 rem=0 [394s]
+saved /home/claude/variants/Aprime_recycle_m3.31e-4.npz; 5188 cycles, 394s

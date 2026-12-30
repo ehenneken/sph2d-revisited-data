@@ -1,0 +1,3 @@
+MODE=buffer MPART=0.00033136 N0=10647 h=0.01386 rate=12675/unit time
+  t=0.30000 cycle=468 N=11442 dt=0.00025 rho=(0.79,5.53) inj=3811 rem=3016 [26s]
+saved /home/claude/variants/test_buffer.npz; 468 cycles, 26s
